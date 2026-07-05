@@ -10,7 +10,7 @@ Minimal example demonstrating static site deployment to King's Landing via GitHu
 - `.pre-commit-config.yaml` -- gitleaks + conventional commits
 
 ## How It Works
-On every push to `main`, the deploy workflow checks out the repo and runs `boxshopio/deploy-to-kingslanding@v1`, which uploads the site directory to King's Landing using the `KL_DEPLOY_KEY` secret.
+On every push to `main`, the deploy workflow checks out the repo and runs `boxshopio/deploy-to-kingslanding@v2`, which uploads the site directory to King's Landing using the `KL_DEPLOY_KEY` secret.
 
 ## Conventions
 - Commit messages follow conventional commits (`feat`, `fix`, `chore`, etc.)
