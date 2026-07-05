@@ -20,7 +20,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Deploy to King's Landing
         if: env.KL_DEPLOY_KEY != ''
-        uses: boxshopio/deploy-to-kingslanding@v1
+        uses: boxshopio/deploy-to-kingslanding@v2
         with:
           project: demo
           directory: .
